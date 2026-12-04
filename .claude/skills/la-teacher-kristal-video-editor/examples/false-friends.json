@@ -1,0 +1,355 @@
+{
+ "_video": "False friends (3 partes) — aprobado dic 2026",
+ "segments": [
+  [
+   "cam1",
+   0.0,
+   0.64
+  ],
+  [
+   "cam1",
+   0.95,
+   4.82
+  ],
+  [
+   "cam1",
+   5.3,
+   13.7
+  ],
+  [
+   "cam1",
+   13.85,
+   19.35
+  ],
+  [
+   "cam2",
+   0.17,
+   2.85
+  ],
+  [
+   "cam2",
+   2.95,
+   6.66
+  ],
+  [
+   "cam2",
+   6.78,
+   11.0
+  ],
+  [
+   "cam2",
+   11.08,
+   15.615
+  ],
+  [
+   "cam3",
+   0.0,
+   11.42
+  ],
+  [
+   "cam3",
+   11.58,
+   13.2
+  ]
+ ],
+ "title": {
+  "text": "False friends",
+  "sub": "palabras que se parecen al español",
+  "mode": "on-mention",
+  "start": 34.77,
+  "duration": 2.39
+ },
+ "cards": [
+  {
+   "id": "c1",
+   "start": 0.7,
+   "end": 4.51,
+   "kind": "word",
+   "en": "Terrific",
+   "es": "no es terrorífico, es <span class='def'>fantástico</span>"
+  },
+  {
+   "id": "c2",
+   "start": 4.51,
+   "end": 8.55,
+   "kind": "word",
+   "en": "Disgrace",
+   "es": "no es desgracia, es <span class='def'>deshonra</span>"
+  },
+  {
+   "id": "c3",
+   "start": 8.55,
+   "end": 12.91,
+   "kind": "word",
+   "en": "Realize",
+   "es": "no es realizar, es <span class='def'>darse cuenta</span>"
+  },
+  {
+   "id": "c4",
+   "start": 12.91,
+   "end": 16.75,
+   "kind": "word",
+   "en": "Deception",
+   "es": "no es decepción, es <span class='def'>engaño</span>"
+  },
+  {
+   "id": "c5",
+   "start": 16.75,
+   "end": 21.09,
+   "kind": "word",
+   "en": "Actually",
+   "es": "no es actualmente, es <span class='def'>en verdad</span>"
+  },
+  {
+   "id": "c6",
+   "start": 21.09,
+   "end": 24.8,
+   "kind": "word",
+   "en": "Notice",
+   "es": "no es noticia, es <span class='def'>aviso</span>"
+  }
+ ],
+ "subs": [
+  [
+   0.0,
+   0.64,
+   "Chicos,"
+  ],
+  [
+   24.8,
+   26.7,
+   "Y así hay muchísimas palabras"
+  ],
+  [
+   26.7,
+   28.18,
+   "que se parecen un poquito"
+  ],
+  [
+   28.18,
+   29.02,
+   "al español,"
+  ],
+  [
+   29.02,
+   30.1,
+   "pero que muchas veces"
+  ],
+  [
+   30.1,
+   31.7,
+   "no tienen absolutamente nada"
+  ],
+  [
+   31.7,
+   32.89,
+   "que ver con esa palabra"
+  ],
+  [
+   32.89,
+   33.555,
+   "en español."
+  ],
+  [
+   33.555,
+   34.755,
+   "Esto en inglés se le llama"
+  ],
+  [
+   37.16,
+   37.975,
+   "y no podemos cometer"
+  ],
+  [
+   37.975,
+   39.435,
+   "el error de caer"
+  ],
+  [
+   39.435,
+   40.735,
+   "y pensar que porque"
+  ],
+  [
+   40.735,
+   42.245,
+   "se parece al español"
+  ],
+  [
+   42.245,
+   43.715,
+   "quiere decir exactamente"
+  ],
+  [
+   43.715,
+   44.975,
+   "lo mismo que el español."
+  ],
+  [
+   44.975,
+   46.595,
+   "¿Comprendo, mi amigo?"
+  ]
+ ],
+ "zooms": [
+  [
+   "fromTo",
+   0,
+   1.0,
+   1.02,
+   0.64,
+   "none"
+  ],
+  [
+   "set",
+   0.64,
+   1.08
+  ],
+  [
+   "set",
+   4.51,
+   1.0
+  ],
+  [
+   "to",
+   4.51,
+   1.03,
+   4.0,
+   "none"
+  ],
+  [
+   "to",
+   8.55,
+   1.07,
+   0.22,
+   "power3.out"
+  ],
+  [
+   "set",
+   12.91,
+   1.0
+  ],
+  [
+   "to",
+   12.91,
+   1.03,
+   3.8,
+   "none"
+  ],
+  [
+   "to",
+   16.75,
+   1.07,
+   0.22,
+   "power3.out"
+  ],
+  [
+   "set",
+   18.41,
+   1.0
+  ],
+  [
+   "set",
+   21.09,
+   1.08
+  ],
+  [
+   "set",
+   24.8,
+   1.0
+  ],
+  [
+   "to",
+   24.8,
+   1.04,
+   4.2,
+   "none"
+  ],
+  [
+   "set",
+   29.02,
+   1.07
+  ],
+  [
+   "set",
+   33.555,
+   1.0
+  ],
+  [
+   "to",
+   34.66,
+   1.12,
+   0.2,
+   "power3.out"
+  ],
+  [
+   "to",
+   36.46,
+   1.05,
+   0.8,
+   "power2.inOut"
+  ],
+  [
+   "set",
+   44.975,
+   1.09
+  ],
+  [
+   "to",
+   44.975,
+   1.11,
+   1.6,
+   "none"
+  ]
+ ],
+ "zoom_origin": "50% 36%",
+ "sfx": [
+  [
+   "pop",
+   34.77,
+   0.19,
+   0.22
+  ],
+  [
+   "pop",
+   0.7,
+   0.2,
+   0.22
+  ],
+  [
+   "pop",
+   4.51,
+   0.2,
+   0.22
+  ],
+  [
+   "pop",
+   8.55,
+   0.2,
+   0.22
+  ],
+  [
+   "pop",
+   12.91,
+   0.2,
+   0.22
+  ],
+  [
+   "pop",
+   16.75,
+   0.2,
+   0.22
+  ],
+  [
+   "pop",
+   21.09,
+   0.2,
+   0.22
+  ]
+ ],
+ "music": {
+  "src": "assets/bgm/music-bed.m4a",
+  "duration": 46.45,
+  "volume": 0.6
+ }
+}

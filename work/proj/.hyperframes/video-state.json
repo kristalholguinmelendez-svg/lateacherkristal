@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "afb80a06-2e00-4649-b270-148dce942add",
-  "currentRevision": "94e305c3-e186-4013-b223-e2cb80bab9f6",
+  "currentRevision": "678116a2-d8b6-4070-aaad-941918125f31",
   "pendingChanges": false,
   "files": {
     "AGENTS.md": {
@@ -41,8 +41,8 @@
       "content": "/root/.cache/hyperframes/history/afb80a06-2e00-4649-b270-148dce942add/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
     },
     "index.html": {
-      "hash": "69e7837ca581248fee117f09866157c937587828da0632da9436d9eed1368db5",
-      "content": "/root/.cache/hyperframes/history/afb80a06-2e00-4649-b270-148dce942add/blobs/69/69e7837ca581248fee117f09866157c937587828da0632da9436d9eed1368db5"
+      "hash": "5bbd231e873bf2dd8f6acb4a94b556122ba6b114918dd7bb75c37a533b5d8e68",
+      "content": "/root/.cache/hyperframes/history/afb80a06-2e00-4649-b270-148dce942add/blobs/5b/5bbd231e873bf2dd8f6acb4a94b556122ba6b114918dd7bb75c37a533b5d8e68"
     },
     "meta.json": {
       "hash": "2dc1b80dbc07fa511d655852e0bf515518f1d2d62b9987f41056ae91b0f1bdbe",
@@ -328,12 +328,27 @@
           "after": "/root/.cache/hyperframes/history/afb80a06-2e00-4649-b270-148dce942add/blobs/69/69e7837ca581248fee117f09866157c937587828da0632da9436d9eed1368db5"
         }
       }
+    },
+    "678116a2-d8b6-4070-aaad-941918125f31": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796352403875,
+      "endedAt": 1796352403877,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/afb80a06-2e00-4649-b270-148dce942add/blobs/69/69e7837ca581248fee117f09866157c937587828da0632da9436d9eed1368db5",
+          "after": "/root/.cache/hyperframes/history/afb80a06-2e00-4649-b270-148dce942add/blobs/5b/5bbd231e873bf2dd8f6acb4a94b556122ba6b114918dd7bb75c37a533b5d8e68"
+        }
+      }
     }
   },
   "checks": {
     "latest": {
-      "revision": "94e305c3-e186-4013-b223-e2cb80bab9f6",
-      "id": "742efadc-78ce-4f25-9cce-9f277893e540"
+      "revision": "678116a2-d8b6-4070-aaad-941918125f31",
+      "id": "5c83712b-1c7b-4edf-859e-5e3b920b5f4f"
     },
     "revisions": {
       "f6a8e265-6641-46e7-81e8-eea4dc3518c6": [
@@ -416,7 +431,6 @@
         {
           "id": "888e8715-c403-4972-9ab6-1454f1f673c8",
           "scope": "project",
-          "report": "/home/user/lateacherkristal/work/proj/.hyperframes/artifacts/checks/888e8715-c403-4972-9ab6-1454f1f673c8.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -446,7 +460,9 @@
           "revision": "2db82027-8b94-43d0-b003-34dbb9d3cf9a",
           "inputFingerprint": "4905afb182079ba6ace546d63c571f829a6daa04191e758b0ddfed763ea396b6",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "fccd7463-1bda-41b9-b3a6-a4dd162e6a5a"
         }
       ],
       "94e305c3-e186-4013-b223-e2cb80bab9f6": [
@@ -482,6 +498,43 @@
           "contentHash": "a4e059260afd0f329c25e6ed72a217d93d7bea42b16dcc8790062040f949a553",
           "revision": "94e305c3-e186-4013-b223-e2cb80bab9f6",
           "inputFingerprint": "bb1245a84142d9e2e639904d46ff5959a4cf93c99e9dd494a3324953a991a4c0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "678116a2-d8b6-4070-aaad-941918125f31": [
+        {
+          "id": "5c83712b-1c7b-4edf-859e-5e3b920b5f4f",
+          "scope": "project",
+          "report": "/home/user/lateacherkristal/work/proj/.hyperframes/artifacts/checks/5c83712b-1c7b-4edf-859e-5e3b920b5f4f.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796352419484,
+          "contentHash": "d27f345cf52ef1004daffb80ce219bfaf971f5c8588191a5a56392ca9313811a",
+          "revision": "678116a2-d8b6-4070-aaad-941918125f31",
+          "inputFingerprint": "043f7fa3c5b6f3002e0fb3bafc213fd3cc81d27a472a340aea5ca4d5a174542c",
           "inputScope": "local-project-files",
           "attribution": "recorded-revision"
         }
@@ -981,15 +1034,15 @@
   },
   "renders": {
     "latest": {
-      "id": "27f80ee5-2775-4c8c-911d-7e1e0a7d30b7",
-      "completedAt": 1795648801634,
-      "output": "/home/user/lateacherkristal/previews/worried-sick-preview-v3.mp4",
+      "id": "fccd7463-1bda-41b9-b3a6-a4dd162e6a5a",
+      "completedAt": 1796352521638,
+      "output": "/home/user/lateacherkristal/exports/LTK_worried-sick_FINAL.mp4",
       "status": "completed",
-      "revision": "94e305c3-e186-4013-b223-e2cb80bab9f6"
+      "revision": "678116a2-d8b6-4070-aaad-941918125f31"
     },
     "retainedRevisions": [
-      "94e305c3-e186-4013-b223-e2cb80bab9f6",
-      "2db82027-8b94-43d0-b003-34dbb9d3cf9a"
+      "678116a2-d8b6-4070-aaad-941918125f31",
+      "94e305c3-e186-4013-b223-e2cb80bab9f6"
     ]
   },
   "pendingArtifactCleanup": []

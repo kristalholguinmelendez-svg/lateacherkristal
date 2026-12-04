@@ -1,0 +1,24 @@
+{
+ "_video": "Worried sick (1 toma) — aprobado v3, nov 2026. Título fijo arriba desde 00:00.000",
+ "segments": [["cam", 0.00, 5.22], ["cam", 5.55, 7.45], ["cam", 7.88, 20.98], ["cam", 21.15, 22.93]],
+ "title": {"text": "Worried sick", "sub": "angustiado / extremadamente<br />preocupado", "mode": "fixed"},
+ "cards": [
+  {"id": "ex1", "start": 7.12, "end": 12.45, "kind": "sentence",
+   "en": "I was <span class='hl'>worried sick</span> about you.",
+   "es": "Estaba <span class='hl'>extremadamente preocupada</span> por ti.", "es_start": 9.90},
+  {"id": "ex2", "start": 12.45, "end": 22.00, "kind": "sentence",
+   "en": "She was <span class='hl'>worried sick</span> when I didn't come home last night.",
+   "es": "Ella estaba <span class='hl'>angustiada</span> cuando no llegué anoche.", "es_start": 16.62}
+ ],
+ "subs": [[0, 1.04, "¿Cómo se dice"], [1.04, 2.17, "angustiado o"], [2.17, 4.25, "extremadamente preocupado"],
+          [4.25, 5.22, "en inglés?"], [5.22, 7.12, "<span class='hl'>Worried sick.</span>"]],
+ "zooms": [["fromTo", 0, 1.0, 1.05, 5.2, "none"], ["set", 5.22, 1.12], ["set", 7.12, 1.0], ["to", 7.12, 1.03, 2.75, "none"],
+           ["to", 9.90, 1.07, 0.22, "power3.out"], ["set", 12.45, 1.0], ["to", 12.80, 1.10, 0.2, "power3.out"],
+           ["to", 13.9, 1.04, 0.8, "power2.inOut"], ["to", 16.62, 1.07, 0.22, "power3.out"], ["set", 20.22, 1.08],
+           ["to", 20.22, 1.11, 1.7, "none"]],
+ "zoom_origin": "50% 39%",
+ "sfx": [["impact-bass-1", 0, 0.68, 0.10], ["whoosh-short", 5.0, 0.37, 0.16], ["pop", 7.12, 0.2, 0.22],
+         ["click-soft", 9.90, 0.22, 0.20], ["pop", 12.42, 0.2, 0.22], ["click-soft", 16.62, 0.28, 0.20]],
+ "music": {"src": "assets/bgm/music-bed.m4a", "duration": 21.92, "volume": 0.55},
+ "_notas": "El cierre '¿Comprendo, mi amigo?' fue una franja compacta (44px) bajo la tarjeta del ejemplo 2 (top 1640px) desde 20.36 s."
+}
