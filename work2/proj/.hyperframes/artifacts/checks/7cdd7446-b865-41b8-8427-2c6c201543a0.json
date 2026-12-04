@@ -66,7 +66,7 @@
           "width": 306.69,
           "height": 102
         },
-        "time": 2.557,
+        "time": 2.589,
         "rect": {
           "left": 116,
           "top": 1267,
@@ -80,12 +80,12 @@
         "text": "Terrific",
         "message": "<div> \"Terrific\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 2.557,
-        "lastSeen": 2.557,
+        "firstSeen": 2.589,
+        "lastSeen": 2.589,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          2.557
+          2.589
         ]
       },
       {
@@ -98,7 +98,7 @@
           "width": 731.36,
           "height": 57
         },
-        "time": 2.557,
+        "time": 2.589,
         "rect": {
           "left": 116,
           "top": 1373,
@@ -112,12 +112,12 @@
         "text": "no es terrorífico, es fantástico",
         "message": "<div> \"no es terrorífico, es fantástico\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 2.557,
-        "lastSeen": 2.557,
+        "firstSeen": 2.589,
+        "lastSeen": 2.589,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          2.557
+          2.589
         ]
       },
       {
@@ -130,7 +130,7 @@
           "width": 384.56,
           "height": 102
         },
-        "time": 7.672,
+        "time": 7.766,
         "rect": {
           "left": 116,
           "top": 1267,
@@ -144,12 +144,12 @@
         "text": "Disgrace",
         "message": "<div> \"Disgrace\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 7.672,
-        "lastSeen": 7.672,
+        "firstSeen": 7.766,
+        "lastSeen": 7.766,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          7.672
+          7.766
         ]
       },
       {
@@ -162,7 +162,7 @@
           "width": 706.56,
           "height": 57
         },
-        "time": 7.672,
+        "time": 7.766,
         "rect": {
           "left": 116,
           "top": 1373,
@@ -176,76 +176,76 @@
         "text": "no es desgracia, es deshonra",
         "message": "<div> \"no es desgracia, es deshonra\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 7.672,
-        "lastSeen": 7.672,
+        "firstSeen": 7.766,
+        "lastSeen": 7.766,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          7.672
+          7.766
         ]
       },
       {
-        "selector": "#ls-c3 > div:nth-of-type(1)",
+        "selector": "#ls-c4 > div:nth-of-type(1)",
         "dataAttributes": {},
         "sourceFile": "compositions/lesson.html",
         "bbox": {
           "x": 116,
           "y": 1267,
-          "width": 313.31,
+          "width": 455.03,
           "height": 102
         },
-        "time": 12.788,
+        "time": 12.943,
         "rect": {
           "left": 116,
           "top": 1267,
-          "right": 429.31,
+          "right": 571.03,
           "bottom": 1369,
-          "width": 313.31,
+          "width": 455.03,
           "height": 102
         },
         "code": "outside_safe_zone",
         "severity": "warning",
-        "text": "Realize",
-        "message": "<div> \"Realize\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "text": "Deception",
+        "message": "<div> \"Deception\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 12.788,
-        "lastSeen": 12.788,
+        "firstSeen": 12.943,
+        "lastSeen": 12.943,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          12.788
+          12.943
         ]
       },
       {
-        "selector": "#ls-c3 > div:nth-of-type(2)",
+        "selector": "#ls-c4 > div:nth-of-type(2)",
         "dataAttributes": {},
         "sourceFile": "compositions/lesson.html",
         "bbox": {
           "x": 116,
           "y": 1373,
-          "width": 739.16,
+          "width": 680.39,
           "height": 57
         },
-        "time": 12.788,
+        "time": 12.943,
         "rect": {
           "left": 116,
           "top": 1373,
-          "right": 855.16,
+          "right": 796.39,
           "bottom": 1430,
-          "width": 739.16,
+          "width": 680.39,
           "height": 57
         },
         "code": "outside_safe_zone",
         "severity": "warning",
-        "text": "no es realizar, es darse cuenta",
-        "message": "<div> \"no es realizar, es darse cuenta\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "text": "no es decepción, es engaño",
+        "message": "<div> \"no es decepción, es engaño\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 12.788,
-        "lastSeen": 12.788,
+        "firstSeen": 12.943,
+        "lastSeen": 12.943,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          12.788
+          12.943
         ]
       },
       {
@@ -258,7 +258,7 @@
           "width": 362.13,
           "height": 102
         },
-        "time": 17.903,
+        "time": 18.12,
         "rect": {
           "left": 116,
           "top": 1267,
@@ -272,12 +272,12 @@
         "text": "Actually",
         "message": "<div> \"Actually\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 17.903,
-        "lastSeen": 17.903,
+        "firstSeen": 18.12,
+        "lastSeen": 18.12,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          17.903
+          18.12
         ]
       },
       {
@@ -290,7 +290,7 @@
           "width": 537.88,
           "height": 109.89
         },
-        "time": 17.903,
+        "time": 18.12,
         "rect": {
           "left": 116,
           "top": 1373,
@@ -304,12 +304,12 @@
         "text": "no es actualmente, es en verdad",
         "message": "<div> \"no es actualmente, es en verdad\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 17.903,
-        "lastSeen": 17.903,
+        "firstSeen": 18.12,
+        "lastSeen": 18.12,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          17.903
+          18.12
         ]
       },
       {
@@ -322,7 +322,7 @@
           "width": 285.58,
           "height": 102
         },
-        "time": 23.018,
+        "time": 23.298,
         "rect": {
           "left": 116,
           "top": 1267,
@@ -336,12 +336,12 @@
         "text": "Notice",
         "message": "<div> \"Notice\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 23.018,
-        "lastSeen": 23.018,
+        "firstSeen": 23.298,
+        "lastSeen": 23.298,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          23.018
+          23.298
         ]
       },
       {
@@ -354,7 +354,7 @@
           "width": 534.95,
           "height": 57
         },
-        "time": 23.018,
+        "time": 23.298,
         "rect": {
           "left": 116,
           "top": 1373,
@@ -368,18 +368,18 @@
         "text": "no es noticia, es aviso",
         "message": "<div> \"no es noticia, es aviso\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 23.018,
-        "lastSeen": 23.018,
+        "firstSeen": 23.298,
+        "lastSeen": 23.298,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          23.018
+          23.298
         ]
       },
       {
         "selector": "#sb4",
         "dataAttributes": {
-          "data-start": "27.620",
+          "data-start": "28.180",
           "data-duration": "0.840",
           "data-track-index": "0"
         },
@@ -390,7 +390,7 @@
           "width": 353.25,
           "height": 76
         },
-        "time": 28.133,
+        "time": 28.475,
         "rect": {
           "left": 323.38,
           "top": 1297,
@@ -404,18 +404,18 @@
         "text": "al español,",
         "message": "<div> \"al español,\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 28.133,
-        "lastSeen": 28.133,
+        "firstSeen": 28.475,
+        "lastSeen": 28.475,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          28.133
+          28.475
         ]
       },
       {
         "selector": "#sb9",
         "dataAttributes": {
-          "data-start": "32.995",
+          "data-start": "33.555",
           "data-duration": "1.200",
           "data-track-index": "0"
         },
@@ -426,7 +426,7 @@
           "width": 631.36,
           "height": 145.44
         },
-        "time": 33.247,
+        "time": 33.652,
         "rect": {
           "left": 184.31,
           "top": 1297,
@@ -440,18 +440,18 @@
         "text": "Esto en inglés se le llama",
         "message": "<div> \"Esto en inglés se le llama\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 33.247,
-        "lastSeen": 33.247,
+        "firstSeen": 33.652,
+        "lastSeen": 33.652,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          33.247
+          33.652
         ]
       },
       {
         "selector": "#sb11",
         "dataAttributes": {
-          "data-start": "37.415",
+          "data-start": "37.975",
           "data-duration": "1.460",
           "data-track-index": "0"
         },
@@ -462,7 +462,7 @@
           "width": 503.39,
           "height": 76
         },
-        "time": 38.363,
+        "time": 38.829,
         "rect": {
           "left": 248.3,
           "top": 1297,
@@ -476,18 +476,18 @@
         "text": "el error de caer",
         "message": "<div> \"el error de caer\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 38.363,
-        "lastSeen": 38.363,
+        "firstSeen": 38.829,
+        "lastSeen": 38.829,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          38.363
+          38.829
         ]
       },
       {
         "selector": "#sb15",
         "dataAttributes": {
-          "data-start": "43.155",
+          "data-start": "43.715",
           "data-duration": "1.260",
           "data-track-index": "0"
         },
@@ -498,7 +498,7 @@
           "width": 524.45,
           "height": 145.44
         },
-        "time": 43.478,
+        "time": 44.006,
         "rect": {
           "left": 237.77,
           "top": 1297,
@@ -512,26 +512,26 @@
         "text": "lo mismo que el español.",
         "message": "<div> \"lo mismo que el español.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 43.478,
-        "lastSeen": 43.478,
+        "firstSeen": 44.006,
+        "lastSeen": 44.006,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          43.478
+          44.006
         ]
       }
     ],
-    "duration": 46.035,
+    "duration": 46.595,
     "samples": [
-      2.557,
-      7.672,
-      12.788,
-      17.903,
-      23.018,
-      28.133,
-      33.247,
-      38.363,
-      43.478
+      2.589,
+      7.766,
+      12.943,
+      18.12,
+      23.298,
+      28.475,
+      33.652,
+      38.829,
+      44.006
     ],
     "transitionSamples": [],
     "transitionSamplesDropped": 0,
@@ -561,11 +561,11 @@
     "findings": [],
     "enabled": true,
     "samples": [
-      2.557,
-      12.788,
-      23.018,
-      33.247,
-      43.478
+      2.589,
+      12.943,
+      23.298,
+      33.652,
+      44.006
     ],
     "checked": 11,
     "passed": 11
@@ -578,7 +578,7 @@
     "findings": [],
     "enabled": true,
     "step": 0.125,
-    "samples": 369
+    "samples": 373
   },
   "audio": {
     "ok": true,
