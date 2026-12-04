@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7",
-  "currentRevision": "d70cfbd7-7a52-4d71-97a2-d58bd7500abf",
+  "currentRevision": "6cf26868-4a55-4a1b-9b1d-10ceb4b850a6",
   "pendingChanges": false,
   "files": {
     "AGENTS.md": {
@@ -45,8 +45,8 @@
       "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
     },
     "index.html": {
-      "hash": "ff9ffe0b8c626f2a2dd344abbf14d9a66f0d8a23dcc2d486a9247b996e464630",
-      "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/ff/ff9ffe0b8c626f2a2dd344abbf14d9a66f0d8a23dcc2d486a9247b996e464630"
+      "hash": "43f6b862b9777347ca3ca7a58be9023252a576ea4ffd9482c2cd3d48624123ce",
+      "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/43/43f6b862b9777347ca3ca7a58be9023252a576ea4ffd9482c2cd3d48624123ce"
     },
     "meta.json": {
       "hash": "844964171c42678e6ab3bdda5b5237c2bdcae50a859957801c7c403beb68b216",
@@ -314,12 +314,27 @@
           "after": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/ff/ff9ffe0b8c626f2a2dd344abbf14d9a66f0d8a23dcc2d486a9247b996e464630"
         }
       }
+    },
+    "6cf26868-4a55-4a1b-9b1d-10ceb4b850a6": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796351660199,
+      "endedAt": 1796351660201,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/ff/ff9ffe0b8c626f2a2dd344abbf14d9a66f0d8a23dcc2d486a9247b996e464630",
+          "after": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/43/43f6b862b9777347ca3ca7a58be9023252a576ea4ffd9482c2cd3d48624123ce"
+        }
+      }
     }
   },
   "checks": {
     "latest": {
-      "revision": "d70cfbd7-7a52-4d71-97a2-d58bd7500abf",
-      "id": "1fd7853d-bd2f-4c25-93c8-85b31fb4f6a1"
+      "revision": "12daeff2-d1b2-4c32-9d29-43e2d1c132af",
+      "id": "2e4c9dc2-c0cb-49b9-a3ec-5f60f9fc1d3c"
     },
     "revisions": {
       "0f5bd619-04b0-4a41-93f7-1e12f42bf4ac": [
@@ -401,7 +416,6 @@
         {
           "id": "c910e436-f314-41dd-8b3d-800e84a51132",
           "scope": "project",
-          "report": "/home/user/lateacherkristal/work2/proj/.hyperframes/artifacts/checks/c910e436-f314-41dd-8b3d-800e84a51132.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -431,14 +445,15 @@
           "revision": "719cb043-7d23-4835-80a4-c6430647a205",
           "inputFingerprint": "7e54be16deea2bab1348dd2f1b01bc45948029453b418b532d081a211420d0aa",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "00b3c34b-cac6-4b8e-88ff-fcd7c6fb1e1d"
         }
       ],
       "d70cfbd7-7a52-4d71-97a2-d58bd7500abf": [
         {
           "id": "1fd7853d-bd2f-4c25-93c8-85b31fb4f6a1",
           "scope": "project",
-          "report": "/home/user/lateacherkristal/work2/proj/.hyperframes/artifacts/checks/1fd7853d-bd2f-4c25-93c8-85b31fb4f6a1.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -468,7 +483,9 @@
           "revision": "d70cfbd7-7a52-4d71-97a2-d58bd7500abf",
           "inputFingerprint": "2282ccd49d0bc634e60e63e3bd92a832cc05a61e1db1dddfbc6c036845c2b0af",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "00b3c34b-cac6-4b8e-88ff-fcd7c6fb1e1d"
         }
       ]
     },
@@ -840,15 +857,15 @@
   },
   "renders": {
     "latest": {
-      "id": "9a922e34-5591-4c6f-8060-25c6ebef085f",
-      "completedAt": 1796350104487,
-      "output": "/home/user/lateacherkristal/previews/false-friends-preview-v2.mp4",
+      "id": "00b3c34b-cac6-4b8e-88ff-fcd7c6fb1e1d",
+      "completedAt": 1796351851106,
+      "output": "/home/user/lateacherkristal/previews/false-friends-preview-v3-sin-musica.mp4",
       "status": "completed",
-      "revision": "12daeff2-d1b2-4c32-9d29-43e2d1c132af"
+      "revision": "6cf26868-4a55-4a1b-9b1d-10ceb4b850a6"
     },
     "retainedRevisions": [
-      "12daeff2-d1b2-4c32-9d29-43e2d1c132af",
-      "6959700b-0c3b-4045-93c1-405684421b49"
+      "6cf26868-4a55-4a1b-9b1d-10ceb4b850a6",
+      "12daeff2-d1b2-4c32-9d29-43e2d1c132af"
     ]
   },
   "pendingArtifactCleanup": []
