@@ -1,0 +1,42 @@
+[Script Info]
+; LA TEACHER KRISTAL — generado por kristal
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Black,80,&H00FFFFFF,&H00FFFFFF,&H00000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.34,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx90\fscy90\t(0,80,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 294.4 0 b 305.5 0 314.4 9 314.4 20 l 314.4 96 b 314.4 107 305.5 116 294.4 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:00.00,0:00:00.34,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx90\fscy90\t(0,80,\fscx100\fscy100)}{\1c&H3B3BFF&}¿CÓMO
+Dialogue: 0,0:00:00.34,0:00:00.66,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx106\fscy106\t(0,90,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 508.2 0 b 519.3 0 528.2 9 528.2 20 l 528.2 96 b 528.2 107 519.3 116 508.2 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:00.34,0:00:00.66,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx106\fscy106\t(0,90,\fscx100\fscy100)}{\1c&H3B3BFF&}¿CÓMO {\1c&H3B3BFF&}DICES
+Dialogue: 0,0:00:00.66,0:00:00.70,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx106\fscy106\t(0,90,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 612.6 0 b 623.7 0 632.6 9 632.6 20 l 632.6 96 b 632.6 107 623.7 116 612.6 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:00.66,0:00:00.70,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx106\fscy106\t(0,90,\fscx100\fscy100)}{\1c&H3B3BFF&}¿CÓMO {\1c&H3B3BFF&}DICES {\1c&H3B3BFF&}EN
+Dialogue: 0,0:00:00.70,0:00:01.14,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx90\fscy90\t(0,80,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 281.5 0 b 292.5 0 301.5 9 301.5 20 l 301.5 96 b 301.5 107 292.5 116 281.5 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:00.70,0:00:01.14,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx90\fscy90\t(0,80,\fscx100\fscy100)}{\1c&H3B3BFF&}INGLÉS
+Dialogue: 0,0:00:01.14,0:00:01.54,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx106\fscy106\t(0,90,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 617.2 0 b 628.2 0 637.2 9 637.2 20 l 637.2 96 b 637.2 107 628.2 116 617.2 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:01.14,0:00:01.54,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx106\fscy106\t(0,90,\fscx100\fscy100)}{\1c&H3B3BFF&}INGLÉS {\1c&H3B3BFF&}CAMBIAR
+Dialogue: 0,0:00:01.54,0:00:01.58,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx106\fscy106\t(0,90,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 718.5 0 b 729.5 0 738.5 9 738.5 20 l 738.5 96 b 738.5 107 729.5 116 718.5 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:01.54,0:00:01.58,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx106\fscy106\t(0,90,\fscx100\fscy100)}{\1c&H3B3BFF&}INGLÉS {\1c&H3B3BFF&}CAMBIAR {\1c&H3B3BFF&}DE
+Dialogue: 0,0:00:01.58,0:00:02.23,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx90\fscy90\t(0,80,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 365.3 0 b 376.3 0 385.3 9 385.3 20 l 385.3 96 b 385.3 107 376.3 116 365.3 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:01.58,0:00:02.23,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx90\fscy90\t(0,80,\fscx100\fscy100)}{\1c&H3B3BFF&}OPINIÓN?
+Dialogue: 0,0:00:02.23,0:00:02.99,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx90\fscy90\t(0,80,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 332.3 0 b 343.4 0 352.3 9 352.3 20 l 352.3 96 b 352.3 107 343.4 116 332.3 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:02.23,0:00:02.99,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx90\fscy90\t(0,80,\fscx100\fscy100)}{\1c&H6BE32B&}CHANGE
+Dialogue: 0,0:00:02.99,0:00:03.47,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx106\fscy106\t(0,90,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 556.4 0 b 567.5 0 576.4 9 576.4 20 l 576.4 96 b 576.4 107 567.5 116 556.4 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:02.99,0:00:03.47,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx106\fscy106\t(0,90,\fscx100\fscy100)}{\1c&H6BE32B&}CHANGE {\1c&H6BE32B&}ONE'S
+Dialogue: 0,0:00:03.47,0:00:04.38,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx106\fscy106\t(0,90,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 750.4 0 b 761.4 0 770.4 9 770.4 20 l 770.4 96 b 770.4 107 761.4 116 750.4 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:03.47,0:00:04.38,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx106\fscy106\t(0,90,\fscx100\fscy100)}{\1c&H6BE32B&}CHANGE {\1c&H6BE32B&}ONE'S {\1c&H6BE32B&}MIND
+Dialogue: 0,0:00:13.34,0:00:14.38,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx90\fscy90\t(0,80,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 481.1 0 b 492.2 0 501.1 9 501.1 20 l 501.1 96 b 501.1 107 492.2 116 481.1 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:13.34,0:00:14.38,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx90\fscy90\t(0,80,\fscx100\fscy100)}{\1c&H3B3BFF&}COMPRENDO
+Dialogue: 0,0:00:14.38,0:00:14.74,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx90\fscy90\t(0,80,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 122.3 0 b 133.3 0 142.3 9 142.3 20 l 142.3 96 b 142.3 107 133.3 116 122.3 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:14.38,0:00:14.74,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx90\fscy90\t(0,80,\fscx100\fscy100)}{\1c&H3B3BFF&}MI
+Dialogue: 0,0:00:14.74,0:00:15.65,Cap,,0,0,0,,{\an5\pos(540,1494)\fscx106\fscy106\t(0,90,\fscx100\fscy100)\p1\bord0\shad0\1c&H000000&\1a&H26&}m 20 0 l 371.2 0 b 382.2 0 391.2 9 391.2 20 l 391.2 96 b 391.2 107 382.2 116 371.2 116 l 20 116 b 9 116 0 107 0 96 l 0 20 b 0 9 9 0 20 0
+Dialogue: 1,0:00:14.74,0:00:15.65,Cap,,0,0,0,,{\an5\pos(540,1497)\fscx106\fscy106\t(0,90,\fscx100\fscy100)}{\1c&H3B3BFF&}MI {\1c&H3B3BFF&}AMIGO

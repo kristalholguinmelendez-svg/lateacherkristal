@@ -1,0 +1,293 @@
+{
+  "name": "clase-02",
+  "title": "Change one's mind",
+  "language": "es",
+  "sources": {
+    "A": "footage/clase02.mov"
+  },
+  "vocab": [
+    "change",
+    "changed",
+    "changes",
+    "mind"
+  ],
+  "approved_terms": [
+    "a",
+    "cambie",
+    "cambié",
+    "de",
+    "ella",
+    "espero",
+    "ir",
+    "la",
+    "lejos",
+    "no",
+    "opinión",
+    "pizza",
+    "que",
+    "quiero",
+    "sobre",
+    "tacos",
+    "tan",
+    "universidad"
+  ],
+  "transcript_fixes": {},
+  "captions": {
+    "enabled": true,
+    "keywords": [],
+    "lang_ranges": [
+      {
+        "src": "A",
+        "s": 2.3,
+        "e": 14.1,
+        "lang": "en"
+      }
+    ],
+    "hide_during": [
+      "example"
+    ]
+  },
+  "audio": {
+    "denoise_strength": "auto",
+    "music": {
+      "generate": "gfunk",
+      "bpm": 92,
+      "seed": 7,
+      "db": -28
+    }
+  },
+  "look": {
+    "auto": true,
+    "stabilize": false,
+    "overrides": {}
+  },
+  "segments": [
+    {
+      "src": "A",
+      "in": 0.04,
+      "out": 2.15,
+      "role": "hook",
+      "framing": "close",
+      "text": "¿Cómo dices en inglés cambiar de opinión?",
+      "phrase": "b1"
+    },
+    {
+      "src": "A",
+      "in": 2.38,
+      "out": 4.67,
+      "role": "curiosity",
+      "framing": "medium",
+      "text": "Change one's mind.",
+      "phrase": "b2"
+    },
+    {
+      "src": "A",
+      "in": 5.16,
+      "out": 9.35,
+      "role": "explanation",
+      "framing": "wide",
+      "text": "I changed my mind. I don't want pizza, I want tacos.",
+      "phrase": "b3"
+    },
+    {
+      "src": "A",
+      "in": 9.35,
+      "out": 14.02,
+      "role": "explanation",
+      "framing": "medium",
+      "text": "I hope she changes her mind about going to college that far away.",
+      "phrase": "b4"
+    },
+    {
+      "src": "A",
+      "in": 14.54,
+      "out": 16.66,
+      "role": "payoff",
+      "framing": "close",
+      "text": "Comprendo, mi amigo.",
+      "phrase": "b5"
+    }
+  ],
+  "zooms": [
+    {
+      "src": "A",
+      "at": 0.02,
+      "kind": "punch",
+      "why": "arranque: zoom desde el primer fotograma"
+    },
+    {
+      "src": "A",
+      "at": 2.5,
+      "kind": "punch",
+      "why": "la respuesta: change one's mind"
+    },
+    {
+      "src": "A",
+      "at": 5.45,
+      "kind": "punch",
+      "why": "changed my mind"
+    },
+    {
+      "src": "A",
+      "at": 8.18,
+      "kind": "punch",
+      "why": "tacos"
+    },
+    {
+      "src": "A",
+      "at": 10.44,
+      "kind": "punch",
+      "why": "changes her mind"
+    },
+    {
+      "src": "A",
+      "at": 12.37,
+      "kind": "punch",
+      "why": "college"
+    },
+    {
+      "src": "A",
+      "at": 14.62,
+      "kind": "punch",
+      "why": "cierre"
+    }
+  ],
+  "graphics": [
+    {
+      "type": "header",
+      "src": "A",
+      "start": 0.0,
+      "dur": 60,
+      "main": "CHANGE ONE'S MIND",
+      "sub": "cambiar de opinión",
+      "pulse": [
+        2.53
+      ],
+      "y": 0.085,
+      "sub_size": 48,
+      "size": 76
+    },
+    {
+      "type": "example",
+      "src": "A",
+      "start": 5.24,
+      "end": 8.9,
+      "text": "I [changed my mind]. I don't want pizza, I want tacos.",
+      "translation": "Cambié de opinión. No quiero pizza, quiero tacos."
+    },
+    {
+      "type": "example",
+      "src": "A",
+      "start": 9.43,
+      "end": 14.3,
+      "text": "I hope she [changes her mind] about going to college that far away.",
+      "translation": "Espero que ella cambie de opinión sobre ir a la universidad tan lejos."
+    }
+  ],
+  "audio_hints": {
+    "A": {
+      "noise_db": -58.2,
+      "speech_db": -22.0,
+      "hum_hz": null
+    }
+  },
+  "asr_model_dir": "assets/models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8",
+  "output": {
+    "tail_hold": 0.6
+  },
+  "plan": [
+    {
+      "id": "b1",
+      "src": "A",
+      "from": 0.05,
+      "to": 1.7,
+      "role": "hook",
+      "framing": "close"
+    },
+    {
+      "id": "b2",
+      "src": "A",
+      "from": 2.53,
+      "to": 3.8,
+      "role": "curiosity",
+      "framing": "medium"
+    },
+    {
+      "id": "b3",
+      "src": "A",
+      "from": 5.24,
+      "to": 8.25,
+      "role": "explanation",
+      "framing": "wide"
+    },
+    {
+      "id": "b4",
+      "src": "A",
+      "from": 9.43,
+      "to": 13.55,
+      "role": "explanation",
+      "framing": "medium"
+    },
+    {
+      "id": "b5",
+      "src": "A",
+      "from": 14.64,
+      "to": 16.05,
+      "role": "payoff",
+      "framing": "close"
+    }
+  ],
+  "brand_overrides": {
+    "colors": {
+      "black": "#000000",
+      "red": "#FF3B3B",
+      "green": "#2BE36B"
+    },
+    "graphics": {
+      "card_fill": "black",
+      "card_alpha": 0.9,
+      "card_text": "green",
+      "label_color": "red",
+      "example_text": "green",
+      "highlight_text": "red",
+      "marker_alpha": 0,
+      "in_ms": 160,
+      "out_ms": 120,
+      "translation_color": "red",
+      "translation_scale": 0.84,
+      "example_size": 56
+    },
+    "captions": {
+      "plate": {
+        "color": "black",
+        "alpha": 0.85,
+        "pad_x": 30,
+        "pad_y": 16,
+        "radius": 20
+      },
+      "lang_colors": {
+        "es": "red",
+        "en": "green"
+      },
+      "reveal": true,
+      "size": 80,
+      "pop_ms": 80
+    },
+    "framing": {
+      "punch": 0.08,
+      "punch_in_ms": 170,
+      "punch_out_ms": 320,
+      "medium": 1.08,
+      "close": 1.16
+    },
+    "layout": {
+      "graphics_center_y": 0.715
+    }
+  },
+  "sfx": {
+    "enabled": true,
+    "whoosh_db": -17,
+    "pop_db": -15,
+    "ding_db": -13
+  }
+}
