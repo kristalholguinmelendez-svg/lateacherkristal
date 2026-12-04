@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7",
-  "currentRevision": "12daeff2-d1b2-4c32-9d29-43e2d1c132af",
+  "currentRevision": "d70cfbd7-7a52-4d71-97a2-d58bd7500abf",
   "pendingChanges": false,
   "files": {
     "AGENTS.md": {
@@ -33,20 +33,20 @@
       "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/c2/c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30"
     },
     "compositions/lesson.html": {
-      "hash": "95ec59ddefba08096ec2763593a344166b8e9281152c72a859c606079e29544f",
-      "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/95/95ec59ddefba08096ec2763593a344166b8e9281152c72a859c606079e29544f"
+      "hash": "e991bd43fd04ea675b885e4d7346e773f1984e31f72c3488b64842caa11f69b7",
+      "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/e9/e991bd43fd04ea675b885e4d7346e773f1984e31f72c3488b64842caa11f69b7"
     },
     "compositions/subs.html": {
-      "hash": "45bc6ebdfdb60971da15dce2653441a86141224e1cbad271a70487b8f340b867",
-      "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/45/45bc6ebdfdb60971da15dce2653441a86141224e1cbad271a70487b8f340b867"
+      "hash": "3054e858922356bbe681b34456e2edf7e57e9d87c5404044b703f05eea3c02e5",
+      "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/30/3054e858922356bbe681b34456e2edf7e57e9d87c5404044b703f05eea3c02e5"
     },
     "hyperframes.json": {
       "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
       "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
     },
     "index.html": {
-      "hash": "270c597379d7faf7bf7828cb6f56ce52124730701c7547b59b7df0a9d5489c98",
-      "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/27/270c597379d7faf7bf7828cb6f56ce52124730701c7547b59b7df0a9d5489c98"
+      "hash": "ff9ffe0b8c626f2a2dd344abbf14d9a66f0d8a23dcc2d486a9247b996e464630",
+      "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/ff/ff9ffe0b8c626f2a2dd344abbf14d9a66f0d8a23dcc2d486a9247b996e464630"
     },
     "meta.json": {
       "hash": "844964171c42678e6ab3bdda5b5237c2bdcae50a859957801c7c403beb68b216",
@@ -123,6 +123,10 @@
     "transcript-part3.json": {
       "hash": "e22fe23049f69dd7866d72534fa5e30025e8b317c0d0540a790765cd87909e95",
       "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/e2/e22fe23049f69dd7866d72534fa5e30025e8b317c0d0540a790765cd87909e95"
+    },
+    ".media/manifest.jsonl": {
+      "hash": "8a64a5ee4bb47602043b41d759a246fc300f0188b4a04c6ee2cf9ce155f9a141",
+      "content": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/8a/8a64a5ee4bb47602043b41d759a246fc300f0188b4a04c6ee2cf9ce155f9a141"
     }
   },
   "revisions": {
@@ -260,12 +264,62 @@
           "after": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/45/45bc6ebdfdb60971da15dce2653441a86141224e1cbad271a70487b8f340b867"
         }
       }
+    },
+    "719cb043-7d23-4835-80a4-c6430647a205": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796350498607,
+      "endedAt": 1796350498611,
+      "files": {
+        ".media/manifest.jsonl": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/8a/8a64a5ee4bb47602043b41d759a246fc300f0188b4a04c6ee2cf9ce155f9a141"
+        },
+        "compositions/lesson.html": {
+          "before": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/95/95ec59ddefba08096ec2763593a344166b8e9281152c72a859c606079e29544f",
+          "after": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/79/79d48acc733baba01ad23422a4a17a71c75dafce8939de1f0d26ffb206ffb7b1"
+        },
+        "compositions/subs.html": {
+          "before": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/45/45bc6ebdfdb60971da15dce2653441a86141224e1cbad271a70487b8f340b867",
+          "after": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/35/35070e250c30186408fcc20b17b1632152a5a3e5dbd7912749e953b5915f645e"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/27/270c597379d7faf7bf7828cb6f56ce52124730701c7547b59b7df0a9d5489c98",
+          "after": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/1e/1e108e2471cde8f195e054674b1fc2336179b0e3e99f4f9685000648a1e67c45"
+        }
+      }
+    },
+    "d70cfbd7-7a52-4d71-97a2-d58bd7500abf": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796350752081,
+      "endedAt": 1796350752086,
+      "files": {
+        "compositions/lesson.html": {
+          "before": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/79/79d48acc733baba01ad23422a4a17a71c75dafce8939de1f0d26ffb206ffb7b1",
+          "after": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/e9/e991bd43fd04ea675b885e4d7346e773f1984e31f72c3488b64842caa11f69b7"
+        },
+        "compositions/subs.html": {
+          "before": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/35/35070e250c30186408fcc20b17b1632152a5a3e5dbd7912749e953b5915f645e",
+          "after": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/30/3054e858922356bbe681b34456e2edf7e57e9d87c5404044b703f05eea3c02e5"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/1e/1e108e2471cde8f195e054674b1fc2336179b0e3e99f4f9685000648a1e67c45",
+          "after": "/root/.cache/hyperframes/history/f8ae4f62-c833-4bb3-ab75-a00bd0cc2fc7/blobs/ff/ff9ffe0b8c626f2a2dd344abbf14d9a66f0d8a23dcc2d486a9247b996e464630"
+        }
+      }
     }
   },
   "checks": {
     "latest": {
-      "revision": "12daeff2-d1b2-4c32-9d29-43e2d1c132af",
-      "id": "2e4c9dc2-c0cb-49b9-a3ec-5f60f9fc1d3c"
+      "revision": "d70cfbd7-7a52-4d71-97a2-d58bd7500abf",
+      "id": "1fd7853d-bd2f-4c25-93c8-85b31fb4f6a1"
     },
     "revisions": {
       "0f5bd619-04b0-4a41-93f7-1e12f42bf4ac": [
@@ -339,6 +393,80 @@
           "contentHash": "05a1d34bcad2a181dfe2ed63fb783e4f715d391d3b265c7a5eda065621a79f90",
           "revision": "12daeff2-d1b2-4c32-9d29-43e2d1c132af",
           "inputFingerprint": "57d06787e5e4b988ce51c1f2bfca2934f24bb8cb6ae029819feeb4abc12c5b68",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "719cb043-7d23-4835-80a4-c6430647a205": [
+        {
+          "id": "c910e436-f314-41dd-8b3d-800e84a51132",
+          "scope": "project",
+          "report": "/home/user/lateacherkristal/work2/proj/.hyperframes/artifacts/checks/c910e436-f314-41dd-8b3d-800e84a51132.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796350518100,
+          "contentHash": "7f5a61059cff4d9ab1aaa9c8c11c00c6b699a43e8f712d9bc52afe7730675516",
+          "revision": "719cb043-7d23-4835-80a4-c6430647a205",
+          "inputFingerprint": "7e54be16deea2bab1348dd2f1b01bc45948029453b418b532d081a211420d0aa",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "d70cfbd7-7a52-4d71-97a2-d58bd7500abf": [
+        {
+          "id": "1fd7853d-bd2f-4c25-93c8-85b31fb4f6a1",
+          "scope": "project",
+          "report": "/home/user/lateacherkristal/work2/proj/.hyperframes/artifacts/checks/1fd7853d-bd2f-4c25-93c8-85b31fb4f6a1.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796350878950,
+          "contentHash": "66248b7fb92ee1f6e3e01047c03945020727a09672d12fe1c354a1fd2c6f78cb",
+          "revision": "d70cfbd7-7a52-4d71-97a2-d58bd7500abf",
+          "inputFingerprint": "2282ccd49d0bc634e60e63e3bd92a832cc05a61e1db1dddfbc6c036845c2b0af",
           "inputScope": "local-project-files",
           "attribution": "recorded-revision"
         }
