@@ -1,0 +1,31 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: var(--ltk-font, "Montserrat", sans-serif); }
+    /* Subtítulos generales: 4–6 palabras, nunca a la vez que una tarjeta */
+    .sb { position: absolute; left: 80px; top: 1285px; width: 840px; text-align: center; }
+    .sb span.box { display: inline-block; background: #000000; border-radius: 14px; padding: 16px 30px 20px; font-weight: 800; font-size: 62px; line-height: 1.12; color: #000000; -webkit-text-stroke: 6px #ffffff; paint-order: stroke fill; }
+    .sb .hl { color: #ff0000; -webkit-text-stroke: 0; }
+  </style>
+  <div id="root" data-composition-id="subs" data-width="1080" data-height="1920">
+    <div id="sb1" class="clip sb" data-start="0.000" data-duration="0.640" data-track-index="0"><span class="box">Chicos,</span></div>
+    <div id="sb2" class="clip sb" data-start="24.240" data-duration="1.900" data-track-index="0"><span class="box">Y así hay muchísimas palabras</span></div>
+    <div id="sb3" class="clip sb" data-start="26.140" data-duration="1.480" data-track-index="0"><span class="box">que se parecen un poquito</span></div>
+    <div id="sb4" class="clip sb" data-start="27.620" data-duration="0.840" data-track-index="0"><span class="box">al español,</span></div>
+    <div id="sb5" class="clip sb" data-start="28.460" data-duration="1.080" data-track-index="0"><span class="box">pero que muchas veces</span></div>
+    <div id="sb6" class="clip sb" data-start="29.540" data-duration="1.600" data-track-index="0"><span class="box">no tienen absolutamente nada</span></div>
+    <div id="sb7" class="clip sb" data-start="31.140" data-duration="1.190" data-track-index="0"><span class="box">que ver con esa palabra</span></div>
+    <div id="sb8" class="clip sb" data-start="32.330" data-duration="0.665" data-track-index="0"><span class="box">en español.</span></div>
+    <div id="sb9" class="clip sb" data-start="32.995" data-duration="1.200" data-track-index="0"><span class="box">Esto en inglés se le llama</span></div>
+    <div id="sb10" class="clip sb" data-start="34.195" data-duration="1.640" data-track-index="0"><span class="box"><span class="hl">false friends</span></span></div>
+    <div id="sb11" class="clip sb" data-start="35.835" data-duration="1.580" data-track-index="0"><span class="box">y no podemos cometer</span></div>
+    <div id="sb12" class="clip sb" data-start="37.415" data-duration="1.460" data-track-index="0"><span class="box">el error de caer</span></div>
+    <div id="sb13" class="clip sb" data-start="38.875" data-duration="1.300" data-track-index="0"><span class="box">y pensar que porque</span></div>
+    <div id="sb14" class="clip sb" data-start="40.175" data-duration="1.510" data-track-index="0"><span class="box">se parece al español</span></div>
+    <div id="sb15" class="clip sb" data-start="41.685" data-duration="1.470" data-track-index="0"><span class="box">quiere decir exactamente</span></div>
+    <div id="sb16" class="clip sb" data-start="43.155" data-duration="1.260" data-track-index="0"><span class="box">lo mismo que el español.</span></div>
+    <div id="sb17" class="clip sb" data-start="44.415" data-duration="1.620" data-track-index="0"><span class="box">¿Comprendo, mi amigo?</span></div>
+  </div>
+  <script>
+    window.__timelines["subs"] = gsap.timeline({ paused: true });
+  </script>
+</template>

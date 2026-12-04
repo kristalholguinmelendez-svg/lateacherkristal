@@ -1,0 +1,212 @@
+[
+  {
+    "text": "esto",
+    "start": 0,
+    "end": 0.22,
+    "id": "w0"
+  },
+  {
+    "text": "en",
+    "start": 0.22,
+    "end": 0.27,
+    "id": "w1"
+  },
+  {
+    "text": "inglés",
+    "start": 0.38,
+    "end": 0.67,
+    "id": "w2"
+  },
+  {
+    "text": "se",
+    "start": 0.67,
+    "end": 0.78,
+    "id": "w3"
+  },
+  {
+    "text": "le",
+    "start": 0.78,
+    "end": 0.89,
+    "id": "w4"
+  },
+  {
+    "text": "llama",
+    "start": 0.89,
+    "end": 1.2,
+    "id": "w5"
+  },
+  {
+    "text": "false",
+    "start": 1.2,
+    "end": 1.67,
+    "id": "w6"
+  },
+  {
+    "text": "friends",
+    "start": 1.97,
+    "end": 2.4,
+    "id": "w7"
+  },
+  {
+    "text": "y",
+    "start": 2.84,
+    "end": 2.9,
+    "id": "w8"
+  },
+  {
+    "text": "no",
+    "start": 2.9,
+    "end": 3.04,
+    "id": "w9"
+  },
+  {
+    "text": "podemos",
+    "start": 3.34,
+    "end": 3.95,
+    "id": "w10"
+  },
+  {
+    "text": "cometer",
+    "start": 4.08,
+    "end": 4.42,
+    "id": "w11"
+  },
+  {
+    "text": "el",
+    "start": 4.42,
+    "end": 4.56,
+    "id": "w12"
+  },
+  {
+    "text": "error",
+    "start": 4.56,
+    "end": 4.88,
+    "id": "w13"
+  },
+  {
+    "text": "de",
+    "start": 4.88,
+    "end": 5.46,
+    "id": "w14"
+  },
+  {
+    "text": "caer",
+    "start": 5.46,
+    "end": 5.88,
+    "id": "w15"
+  },
+  {
+    "text": "y",
+    "start": 5.88,
+    "end": 6.06,
+    "id": "w16"
+  },
+  {
+    "text": "pensar",
+    "start": 6.06,
+    "end": 6.5,
+    "id": "w17"
+  },
+  {
+    "text": "que",
+    "start": 6.5,
+    "end": 6.7,
+    "id": "w18"
+  },
+  {
+    "text": "porque",
+    "start": 6.72,
+    "end": 7.18,
+    "id": "w19"
+  },
+  {
+    "text": "se",
+    "start": 7.18,
+    "end": 7.33,
+    "id": "w20"
+  },
+  {
+    "text": "parece",
+    "start": 7.33,
+    "end": 7.79,
+    "id": "w21"
+  },
+  {
+    "text": "al",
+    "start": 7.79,
+    "end": 7.93,
+    "id": "w22"
+  },
+  {
+    "text": "español",
+    "start": 8.12,
+    "end": 8.36,
+    "id": "w23"
+  },
+  {
+    "text": "quiere",
+    "start": 8.69,
+    "end": 8.94,
+    "id": "w24"
+  },
+  {
+    "text": "decir",
+    "start": 8.94,
+    "end": 9.13,
+    "id": "w25"
+  },
+  {
+    "text": "exactamente",
+    "start": 9.56,
+    "end": 10.16,
+    "id": "w26"
+  },
+  {
+    "text": "lo",
+    "start": 10.16,
+    "end": 10.27,
+    "id": "w27"
+  },
+  {
+    "text": "mismo",
+    "start": 10.34,
+    "end": 10.67,
+    "id": "w28"
+  },
+  {
+    "text": "que",
+    "start": 10.8,
+    "end": 10.92,
+    "id": "w29"
+  },
+  {
+    "text": "el",
+    "start": 10.92,
+    "end": 11.07,
+    "id": "w30"
+  },
+  {
+    "text": "español",
+    "start": 11.07,
+    "end": 11.61,
+    "id": "w31"
+  },
+  {
+    "text": "comprendo",
+    "start": 11.61,
+    "end": 12.29,
+    "id": "w32"
+  },
+  {
+    "text": "mi",
+    "start": 12.33,
+    "end": 12.44,
+    "id": "w33"
+  },
+  {
+    "text": "amigo",
+    "start": 12.44,
+    "end": 12.9,
+    "id": "w34"
+  }
+]

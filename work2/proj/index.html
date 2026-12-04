@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* La Teacher Kristal — identidad visual fija */
+      :root {
+        --ltk-black: #000000;
+        --ltk-red: #ff0000;
+        --ltk-outline: #ffffff;
+        --ltk-font: "Montserrat", sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--ltk-black); }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+      #bg { position: absolute; inset: 0; background: var(--ltk-black); }
+      #cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 2; }
+      #cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+      #lesson, #subs { z-index: 5; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="46.035" data-width="1080" data-height="1920">
+      <div id="bg"></div>
+      <!-- Cámara: 3 partes unidas, 10 tomas; cortes solo en silencios. data-media-start = entrada en cada parte -->
+      <div id="cam" data-layout-allow-overflow>
+        <video id="take1" class="clip" src="assets/cam1.mp4" data-start="0.000" data-duration="0.640" data-media-start="0.00" data-has-audio="true" data-track-index="0" playsinline></video>
+        <video id="take2" class="clip" src="assets/cam1.mp4" data-start="0.640" data-duration="3.870" data-media-start="0.95" data-has-audio="true" data-track-index="0" playsinline></video>
+        <video id="take3" class="clip" src="assets/cam1.mp4" data-start="4.510" data-duration="8.400" data-media-start="5.30" data-has-audio="true" data-track-index="0" playsinline></video>
+        <video id="take4" class="clip" src="assets/cam1.mp4" data-start="12.910" data-duration="4.770" data-media-start="13.85" data-has-audio="true" data-track-index="0" playsinline></video>
+        <video id="take5" class="clip" src="assets/cam2.mp4" data-start="17.680" data-duration="2.850" data-media-start="0.00" data-has-audio="true" data-track-index="0" playsinline></video>
+        <video id="take6" class="clip" src="assets/cam2.mp4" data-start="20.530" data-duration="3.710" data-media-start="2.95" data-has-audio="true" data-track-index="0" playsinline></video>
+        <video id="take7" class="clip" src="assets/cam2.mp4" data-start="24.240" data-duration="4.220" data-media-start="6.78" data-has-audio="true" data-track-index="0" playsinline></video>
+        <video id="take8" class="clip" src="assets/cam2.mp4" data-start="28.460" data-duration="4.535" data-media-start="11.08" data-has-audio="true" data-track-index="0" playsinline></video>
+        <video id="take9" class="clip" src="assets/cam3.mp4" data-start="32.995" data-duration="11.420" data-media-start="0.00" data-has-audio="true" data-track-index="0" playsinline></video>
+        <video id="take10" class="clip" src="assets/cam3.mp4" data-start="44.415" data-duration="1.620" data-media-start="11.58" data-has-audio="true" data-track-index="0" playsinline></video>
+      </div>
+      <div id="lesson" data-composition-id="lesson" data-composition-src="compositions/lesson.html" data-start="0" data-duration="46.035" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="subs" data-composition-id="subs" data-composition-src="compositions/subs.html" data-start="0" data-duration="46.035" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <!-- Música: catálogo HeyGen (track fd10b7bae1364a47816e6fea50bdd7ff), ducking ya aplicado; volumen 0.55 aprobado en v3 -->
+      <audio id="music" class="clip" src="assets/bgm/music-bed.m4a" data-start="0" data-duration="45.9" data-volume="0.55" data-track-index="4"></audio>
+      <!-- Efectos: golpe suave en el título y pop en cada tarjeta, siempre en silencios -->
+      <audio id="sfx-title" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="0" data-duration="0.68" data-volume="0.10" data-fade-out="0.4" data-track-index="3"></audio>
+      <audio id="sfx-c1" class="clip" src="assets/sfx/pop.mp3" data-start="0.70" data-duration="0.2" data-volume="0.22" data-fade-out="0.06" data-track-index="3"></audio>
+      <audio id="sfx-c2" class="clip" src="assets/sfx/pop.mp3" data-start="4.51" data-duration="0.2" data-volume="0.22" data-fade-out="0.06" data-track-index="3"></audio>
+      <audio id="sfx-c3" class="clip" src="assets/sfx/pop.mp3" data-start="8.55" data-duration="0.2" data-volume="0.22" data-fade-out="0.06" data-track-index="3"></audio>
+      <audio id="sfx-c4" class="clip" src="assets/sfx/pop.mp3" data-start="12.91" data-duration="0.2" data-volume="0.22" data-fade-out="0.06" data-track-index="3"></audio>
+      <audio id="sfx-c5" class="clip" src="assets/sfx/pop.mp3" data-start="16.75" data-duration="0.2" data-volume="0.22" data-fade-out="0.06" data-track-index="3"></audio>
+      <audio id="sfx-c6" class="clip" src="assets/sfx/pop.mp3" data-start="20.53" data-duration="0.2" data-volume="0.22" data-fade-out="0.06" data-track-index="3"></audio>
+    </div>
+    <script>
+      // Zooms de cámara 100–112 %; textos estáticos en otra capa
+      const tl = gsap.timeline({ paused: true });
+      const O = { transformOrigin: "50% 36%" };
+      tl.fromTo("#cam", { scale: 1.0, ...O }, { scale: 1.02, duration: 0.64, ease: "none" }, 0);
+      tl.set("#cam", { scale: 1.08 }, 0.64);
+      tl.set("#cam", { scale: 1.0 }, 4.51);
+      tl.to("#cam", { scale: 1.03, duration: 4.0, ease: "none" }, 4.51);
+      tl.to("#cam", { scale: 1.07, duration: 0.22, ease: "power3.out" }, 8.55);
+      tl.set("#cam", { scale: 1.0 }, 12.91);
+      tl.to("#cam", { scale: 1.03, duration: 3.8, ease: "none" }, 12.91);
+      tl.to("#cam", { scale: 1.07, duration: 0.22, ease: "power3.out" }, 16.75);
+      tl.set("#cam", { scale: 1.0 }, 17.68);
+      tl.set("#cam", { scale: 1.08 }, 20.53);
+      tl.set("#cam", { scale: 1.0 }, 24.24);
+      tl.to("#cam", { scale: 1.04, duration: 4.2, ease: "none" }, 24.24);
+      tl.set("#cam", { scale: 1.07 }, 28.46);
+      tl.set("#cam", { scale: 1.0 }, 32.995);
+      tl.to("#cam", { scale: 1.12, duration: 0.2, ease: "power3.out" }, 34.1);
+      tl.to("#cam", { scale: 1.05, duration: 0.8, ease: "power2.inOut" }, 35.9);
+      tl.set("#cam", { scale: 1.09 }, 44.415);
+      tl.to("#cam", { scale: 1.11, duration: 1.6, ease: "none" }, 44.415);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

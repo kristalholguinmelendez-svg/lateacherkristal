@@ -1,0 +1,51 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: var(--ltk-font, "Montserrat", sans-serif); }
+    /* Tarjeta del título: visible desde 00:00.000, sin animación */
+    #ls-header {
+      position: absolute; left: 50%; top: 250px; transform: translateX(-50%);
+      background: #000000; border-radius: 18px; padding: 18px 40px 22px;
+      display: flex; flex-direction: column; align-items: center; white-space: nowrap;
+    }
+    #ls-phrase { color: #ff0000; font-weight: 800; font-size: 88px; line-height: 1; letter-spacing: -2px; text-transform: uppercase; }
+    #ls-meaning { margin-top: 10px; text-align: center; font-weight: 800; font-size: 34px; line-height: 1.15; color: #000000; -webkit-text-stroke: 5.5px #ffffff; paint-order: stroke fill; }
+    /* Tarjetas de false friends: completas, fijas, sin movimiento */
+    .ls-ex { position: absolute; left: 80px; top: 1250px; width: 840px; background: #000000; border-radius: 18px; padding: 26px 36px 30px; }
+    .ls-en { font-weight: 800; font-size: 84px; line-height: 1; letter-spacing: -1px; }
+    .ls-es { margin-top: 16px; font-weight: 800; font-size: 46px; line-height: 1.15; color: #000000; -webkit-text-stroke: 5.5px #ffffff; paint-order: stroke fill; }
+    .hl { color: #ff0000; -webkit-text-stroke: 0; }
+  </style>
+  <div id="root" data-composition-id="lesson" data-width="1080" data-height="1920">
+    <div id="ls-header">
+      <div id="ls-phrase">False friends</div>
+      <div id="ls-meaning">palabras que se parecen al español</div>
+    </div>
+    <div id="ls-c1" class="clip ls-ex" data-start="0.70" data-duration="3.81" data-track-index="0">
+      <div class="ls-en hl">Terrific</div>
+      <div class="ls-es">no es terrorífico, es fantástico</div>
+    </div>
+    <div id="ls-c2" class="clip ls-ex" data-start="4.51" data-duration="4.04" data-track-index="0">
+      <div class="ls-en hl">Disgrace</div>
+      <div class="ls-es">no es desgracia, es deshonra</div>
+    </div>
+    <div id="ls-c3" class="clip ls-ex" data-start="8.55" data-duration="4.36" data-track-index="0">
+      <div class="ls-en hl">Realize</div>
+      <div class="ls-es">no es realizar, es darse cuenta</div>
+    </div>
+    <div id="ls-c4" class="clip ls-ex" data-start="12.91" data-duration="3.84" data-track-index="0">
+      <div class="ls-en hl">Deception</div>
+      <div class="ls-es">no es decepción, es engaño</div>
+    </div>
+    <div id="ls-c5" class="clip ls-ex" data-start="16.75" data-duration="3.78" data-track-index="0">
+      <div class="ls-en hl">Actually</div>
+      <div class="ls-es">no es actualmente, es en verdad</div>
+    </div>
+    <div id="ls-c6" class="clip ls-ex" data-start="20.53" data-duration="3.71" data-track-index="0">
+      <div class="ls-en hl">Notice</div>
+      <div class="ls-es">no es noticia, es aviso</div>
+    </div>
+  </div>
+  <script>
+    window.__timelines["lesson"] = gsap.timeline({ paused: true });
+  </script>
+</template>

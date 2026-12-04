@@ -12,3 +12,17 @@ work/proj/boards/stills/contact-sheet.jpg
 node_modules/
 work/auth.log
 previews/
+work2/src/
+work2/chk/
+work2/snaps/
+work2/snip/
+work2/t1/
+work2/t2/
+work2/t3/
+work2/mix/
+work2/render.log
+work2/proj/assets/cam*.mp4
+work2/proj/renders/
+work2/proj/.media/
+work/proj/.media/
+work/mix/
