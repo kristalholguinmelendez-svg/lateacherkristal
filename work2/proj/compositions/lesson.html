@@ -1,7 +1,9 @@
 <template>
   <style>
     #root { position: absolute; inset: 0; font-family: var(--ltk-font, "Montserrat", sans-serif); }
-    /* Tarjeta del título: visible desde 00:00.000, sin animación */
+    /* Definición correcta en verde (autorizado por Kristal para este video) */
+    .def { color: #00e000; -webkit-text-stroke: 0; white-space: nowrap; }
+    .ls-ff { text-align: center; }
     #ls-header {
       position: absolute; left: 50%; top: 250px; transform: translateX(-50%);
       background: #000000; border-radius: 18px; padding: 18px 40px 22px;
@@ -16,33 +18,34 @@
     .hl { color: #ff0000; -webkit-text-stroke: 0; }
   </style>
   <div id="root" data-composition-id="lesson" data-width="1080" data-height="1920">
-    <div id="ls-header">
-      <div id="ls-phrase">False friends</div>
-      <div id="ls-meaning">palabras que se parecen al español</div>
+    <!-- "False friends" aparece solo cuando Kristal lo menciona (34.2 s), abajo, nunca sobre la frente -->
+    <div id="ls-ff" class="clip ls-ex ls-ff" data-start="34.21" data-duration="2.39" data-track-index="0">
+      <div class="ls-en hl">FALSE FRIENDS</div>
+      <div class="ls-es">palabras que se parecen al español</div>
     </div>
     <div id="ls-c1" class="clip ls-ex" data-start="0.70" data-duration="3.81" data-track-index="0">
       <div class="ls-en hl">Terrific</div>
-      <div class="ls-es">no es terrorífico, es fantástico</div>
+      <div class="ls-es">no es terrorífico, es <span class='def'>fantástico</span></div>
     </div>
     <div id="ls-c2" class="clip ls-ex" data-start="4.51" data-duration="4.04" data-track-index="0">
       <div class="ls-en hl">Disgrace</div>
-      <div class="ls-es">no es desgracia, es deshonra</div>
+      <div class="ls-es">no es desgracia, es <span class='def'>deshonra</span></div>
     </div>
     <div id="ls-c3" class="clip ls-ex" data-start="8.55" data-duration="4.36" data-track-index="0">
       <div class="ls-en hl">Realize</div>
-      <div class="ls-es">no es realizar, es darse cuenta</div>
+      <div class="ls-es">no es realizar, es <span class='def'>darse cuenta</span></div>
     </div>
     <div id="ls-c4" class="clip ls-ex" data-start="12.91" data-duration="3.84" data-track-index="0">
       <div class="ls-en hl">Deception</div>
-      <div class="ls-es">no es decepción, es engaño</div>
+      <div class="ls-es">no es decepción, es <span class='def'>engaño</span></div>
     </div>
     <div id="ls-c5" class="clip ls-ex" data-start="16.75" data-duration="3.78" data-track-index="0">
       <div class="ls-en hl">Actually</div>
-      <div class="ls-es">no es actualmente, es en verdad</div>
+      <div class="ls-es">no es actualmente, es <span class='def'>en verdad</span></div>
     </div>
     <div id="ls-c6" class="clip ls-ex" data-start="20.53" data-duration="3.71" data-track-index="0">
       <div class="ls-en hl">Notice</div>
-      <div class="ls-es">no es noticia, es aviso</div>
+      <div class="ls-es">no es noticia, es <span class='def'>aviso</span></div>
     </div>
   </div>
   <script>
